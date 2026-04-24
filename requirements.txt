@@ -1,0 +1,3 @@
+slither-analyzer>=0.11.0
+mythril>=0.24.0
+pytest>=7.0
