@@ -1,8 +1,21 @@
-.venv/
-.pytest_cache/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Reports / outputs
 reports/
 sarif/
-fixtures/raw/
+*.sarif
+*.jsonl
+
+# OS / editor
+.DS_Store
+.vscode/
